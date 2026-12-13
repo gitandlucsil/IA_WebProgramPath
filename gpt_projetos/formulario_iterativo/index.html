@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de contatos</title>
+</head>
+<body>
+    <main>
+        <h1>Cadastro de contatos</h1>
+        <!-- Formulário principal -->
+        <form id="form-cadastro">
+            <!-- Dados pessoais -->
+            <fieldset>
+                <legend>Informações pessoais</legend>
+                <label for="nome">Nome:</label>
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    autocomplete="name"
+                    required
+                >
+                <label for="email">E-mail:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                >
+                <label for="confirmar-email">Confirmar E-mail:</label>
+                <input
+                    type="confirmar-email"
+                    id="confirmar-email"
+                    name="confirmar-email"
+                    autocomplete="email"
+                    required
+                >
+                <label for="fone">Telefone:</label>
+                <input
+                    type="text"
+                    id="fone"
+                    name="fone"
+                    autocomplete="phone"
+                    required
+                >
+                <label for="categoria">Categoria do contato:</label>
+                <select id="categoria" name="categoria" required>
+                    <option value="pessoal">Pessoal</option>
+                    <option value="profissional">Profissional</option>
+                    <option value="comercial">Comercial</option>
+                </select>
+                <label for="observacoes">Ovservações</label>
+                <textarea 
+                    id="observacoes" 
+                    name="observacoes" 
+                    minlength="10" 
+                    maxlength="500" 
+                    rows="4" 
+                    aria-describedby="campo-observacoes" 
+                    required
+                ></textarea>
+
+            </fieldset>
+            <!-- Botão de envio -->
+            <button type="submit">
+                Cadastrar contato
+            </button>
+            <button type="reset">
+                Limpar formulário
+            </button>
+        </form>
+    </main>
+</body>
+</html>
