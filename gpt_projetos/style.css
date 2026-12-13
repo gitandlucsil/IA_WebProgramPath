@@ -1,0 +1,84 @@
+/* Configuração geral da página */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7d4;
+    color: #222;
+}
+
+footer {
+    background-color: #44407d;
+}
+
+/* Estilização do cabeçalho */
+header {
+    background-color: #172554;
+    color: white;
+    padding: 24px;
+}
+
+/* Organiza os links do menu */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+/* Estiliza os links */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Organiza os projetos em três colunas */
+#projetos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Estiliza cada projeto */
+#projetos article {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Quando a tela tiver até 600px */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #projetos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Botão oculto inicialmente */
+#menu-toggle {
+    display: none;
+}
+
+/* Comportamento em dispositivos móveis */
+@media (max-width: 600px) {
+    /* Exibe o botão */
+    #menu-toggle {
+        display: block;
+    }
+    /* Esconde o menu inicialmente */
+    nav {
+        display: none;
+        flex-direction: column;
+    }
+    /* Exibe o menu quando estiver aberto */
+    nav.aberta {
+        display: flex;
+    }
+}
